@@ -1,0 +1,8 @@
+streamlit
+langgraph
+langgraph-checkpoint-sqlite
+langchain-core
+langchain-ollama
+langchain-chroma
+chromadb
+python-pptx

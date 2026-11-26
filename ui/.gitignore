@@ -1,0 +1,31 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+chroma_db/
+.DS_Store
+# Vector database
+chroma_db/
+.chroma/
+
+# Generated files
+*.log
+.DS_Store
+
+# Temporary files
+temp/
+tmp/
+# Local databases
+**/chroma_db/
+**/checkpoints.sqlite*
+**/memory.sqlite*
+*.sqlite-shm
+*.sqlite-wal
+
+# Python cache
+**/__pycache__/
+
+# Local traces
+traces/
